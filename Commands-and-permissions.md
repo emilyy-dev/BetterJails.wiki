@@ -1,6 +1,3 @@
-## Commands and permissions
-
-
 ### Commands
 
 * `/setjail <jail name>` / Adds a new jail location where the command is executed.
